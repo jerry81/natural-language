@@ -8,8 +8,10 @@
 
 - ю -> 'you'
 
-- ы -> 'uiee'
+- ы -> 'uiee' typed with 'y'
 
 - у -> 'glue'
 
 - ж -> 'zh' typed with ']'
+
+- ь -> soft sign, indicates preceding consonant is soft, typed with '-'

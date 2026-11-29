@@ -100,3 +100,7 @@
 18.  We have cats.
 - у день есть кошки - incorrect
 - у нас есть кошки - correct
+
+19.  у меня есть столы
+- I already have tables - incorrect
+- I have tables - correct

@@ -1,5 +1,7 @@
 # a
 
+anche - also
+
 al - to
 
 l'ape - bee
@@ -28,6 +30,8 @@ Un Bicchiere - a cup
 - la/una bevanda - beverage
 
 # c
+
+ci sono - there are
 
 cetriolo - cucumber
 
@@ -118,6 +122,8 @@ loro - they
 Lo - the
 
 # m
+
+mirtillo - blueberry
 
 mangio - eats
 

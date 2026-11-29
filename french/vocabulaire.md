@@ -1,5 +1,7 @@
 # a
 
+apportes - (you) bring
+
 aussi - also
 
 allons - (we) go to
@@ -41,6 +43,8 @@ Bonne soirée - have a good night
 Bonne nuit - good night
 
 # c
+
+cadeau - gift/present
 
 cherche - search
 
@@ -168,6 +172,8 @@ ici - here
 - Mnemonic: "Easy to see" where you are when you're "here"
 
 # j
+
+j'ai - I have
 
 japonais - japanese
 

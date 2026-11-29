@@ -1,5 +1,7 @@
 # a
 
+allerlei - all sorts of, various
+
 Alsjeblieft - Please - Please don't bleef!
 
 de aardbei - strawberry
@@ -226,6 +228,8 @@ onze - our
 
 # s
 
+sommige - some
+
 schoon - clean
 - like schöen
 
@@ -264,6 +268,8 @@ een uil - owl
 
 # v
 
+verschillende - different, various
+
 van mij - mine
 
 vers - fresh
@@ -279,6 +285,8 @@ vrouw - woman
 vlees - meat
 
 # w
+
+weinig - few, little
 
 want - because
 
