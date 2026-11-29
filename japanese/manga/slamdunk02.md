@@ -2334,3 +2334,26 @@ p.  233
 
 - 名物アメとムチ　→ The famous carrot and stick approach
 - アメとムチ　→ あめとむち　→ carrot and stick (literally "candy and whip")
+
+p.  234
+- とにかくいいか　→ Anyway, is it okay?
+
+- 一種間後には　→ In a week
+- 陵南との練習試合が迫ったいる　→ The practice match with Ryonan is approaching
+- 迫ったいる　→ せまったいる　→ approaching, imminent
+
+- 昨年県でベスト4の　→ Last year's best 4 in the prefecture
+- 昨年　→ さくねん　→ last year
+- 県でベスト4　→ けんでベスト4　→ best 4 in the prefecture
+
+- 新チームの実力試される始めての試合になる　→ It will be the first match to test the new team's abilities
+- 新チーム　→ しんチーム　→ new team
+- 実力　→ じつりょく　→ ability, capability
+- 試される　→ ためされる　→ to be tested
+- 始めての試合　→ はじめてのしあい　→ first match
+
+- これに勝ってインターハイ予選へのはずみをつけるんだ
+- 弾み　→ はずみ　→ momentum, impetus
+
+- 気合い入れていけよ　→ Put your spirit into it, go for it
+- 気合い　→ きあい　→ spirit, energy, fighting spirit
