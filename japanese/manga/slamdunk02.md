@@ -2357,3 +2357,18 @@ p.  234
 
 - 気合い入れていけよ　→ Put your spirit into it, go for it
 - 気合い　→ きあい　→ spirit, energy, fighting spirit
+
+p.  235
+- いよいよ　→ Finally, at last
+
+- 試合か　→ Is it the match?
+
+- 俺の実力を発揮する時が来た　→ The time has come to demonstrate my abilities
+- 実力　→ じつりょく　→ ability, capability
+- 発揮する　→ はっきする　→ to demonstrate, to exhibit
+- 時　→ とき　→ time, moment
+
+- よし　そんじゃ行くぞ　→ Alright, let's go
+- よし　→ よし　→ alright, okay
+- そんじゃ　→ それじゃ　→ then, in that case
+- 行くぞ　→ いくぞ　→ let's go (informal, masculine)
