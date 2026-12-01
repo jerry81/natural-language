@@ -58,6 +58,8 @@
 
 ## ぶ
 
+部長　→ ぶちょう　→ department head
+
 部活　→ ぶかつ　→ club activities
 
 文法　→ ぶんぽ　→ grammar
@@ -91,6 +93,8 @@
 # c
 
 ## ち
+
+中央　→ ちゅうおう　→ center
 
 地域　→ ちいき　→ region
 
@@ -242,6 +246,9 @@
 # h
 
 ## は
+
+測りましょう　→ はかりましょう　→ let's measure
+計りましょう　→ はかりましょう　→ let's weigh
 
 筈　→ はず　→ should be, expected to be
 
@@ -473,6 +480,8 @@
 # k
 
 ## か
+
+開催　→ かいさい　→ holding (an event)
 
 籠　→ かご　→ basket
 
@@ -914,6 +923,8 @@ islam教　→ きょう
 
 ## な
 
+名札　→ なふだ　→ name tag
+
 並びます　→ ならびます　→ to line up
 
 並べて　→ ならべて　→ to line up
@@ -984,6 +995,8 @@ islam教　→ きょう
 # o
 
 ## お　
+
+怒ります　→ おこります　→ get angry
 
 お絞り　→ おしぼり　→ wet towel (provided at restaurants)
 
@@ -1307,6 +1320,8 @@ islam教　→ きょう
 # t
 
 ## た
+
+担当します　→ たんとうします　→ to be in charge of
 
 畳みます　→ たたみます　→ to fold (tatami mats)
 
