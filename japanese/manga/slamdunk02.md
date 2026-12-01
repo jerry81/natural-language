@@ -2372,3 +2372,20 @@ p.  235
 - よし　→ よし　→ alright, okay
 - そんじゃ　→ それじゃ　→ then, in that case
 - 行くぞ　→ いくぞ　→ let's go (informal, masculine)
+
+p. 236
+- 湘北高校　部員１３名　→ Shōhoku High School, 13 members
+
+- 去年の成績はどの大会もいまいちパッとせえへん　→ Last year's results were not impressive in any tournament
+- 去年の成績　→ きょねんのせいせき　→ last year's results
+- いまいち　→ いまいち　→ not quite, unsatisfactory
+- パッとせえへん　→ パッとせえへん　→ not impressive, not outstanding
+
+- しかし今年はスーパールーキーといわれる流川が加わっとる　→ However, this year, the so-called super rookie Rukawa has joined
+- スーパールーキー　→ すーぱーるーきー　→ super rookie
+- 加わっとる　→ くわわっとる　→ has joined
+
+- 要チェックや　→ You must check (him) out, keep an eye on (him)
+
+- おお姉ちゃんちょっと聞きますけど　バスケ部の体育館は　→ Hey, big sister, may I ask, the basketball club's gym is...
+
