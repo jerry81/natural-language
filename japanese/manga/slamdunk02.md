@@ -2389,3 +2389,29 @@ p. 236
 
 - おお姉ちゃんちょっと聞きますけど　バスケ部の体育館は　→ Hey, big sister, may I ask, the basketball club's gym is...
 
+p. 237
+- だいぶ入るように　なってきたぞ　レイアップ　→ It's starting to go in quite a lot, layup
+- だいぶ　→ だいぶ　→ considerably, quite a lot
+- 入るように　→ はいるように　→ to go in, to be successful (in basketball context)
+- なってきた　→ なってきた　→ has become, has started to
+- レイアップ　→ れいあっぷ　→ layup (basketball)
+
+- これが　天才につきものの影の努力ってやつだな　→ This is the hidden effort that comes with being a genius
+- 天才　→ てんさい　→ genius
+- 影の努力　→ かげのどりょく　→ hidden effort, behind-the-scenes effort
+
+- この天才桜木が実は　みんなが帰って　からも一人で特訓してるとは思うまい　見てるよ　→ This genius Sakuragi is actually training alone even after everyone has gone home, I bet you didn't think that, I'm watching
+- 特訓　→ とっくん　→ special training, intensive practice
+- からも　→ からも　→ even after (someone) has gone
+- 思うまい　→ おもうまい　→ I bet you didn't think that
+
+- 晴子さんがその姿を見たらどう思うかな　→ I wonder what Haruko would think if she saw that scene
+- 姿　→ すがた　→ figure, appearance, scene
+
+- 見られたら影の努力になんねーか　→ If seen, wouldn't it ruin the hidden effort?
+
+- そうだ　ゴリもいないし　→ That's right, Gori isn't here either
+
+- ダンクをやろう　→ Let's do a dunk
+
+
