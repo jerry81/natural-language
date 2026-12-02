@@ -1608,3 +1608,12 @@ Kannst du das Hemd anziehen - correct
 448.  Our grandma doesn't snore
 - Unsere Oma schnart nicht - incorrect
 - Unsere Oma schnarcht nicht - correct
+
+449.  Du kommst nächsten Jahr - incorrect
+- Du kommst nächstes Jahr - correct
+
+450.  Er kommt nächste Montag - incorrect
+- Er kommt nächsten Montag - correct
+
+451.  Sie kommt nächstes Woche - incorrect
+- Sie kommt nächste Woche - correct
