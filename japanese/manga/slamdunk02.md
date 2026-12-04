@@ -2414,4 +2414,23 @@ p. 237
 
 - ダンクをやろう　→ Let's do a dunk
 
+p. 238
+- スカッと一発　→ A refreshing shot
 
+- ドリブルの音や　→ The sound of dribbling and...
+
+- あすこやな　→ It's over there, isn't it?
+
+- やっとる　こんな遅くまで　→ Practicing even this late
+- こんな遅くまで　→ こんなおそくまで　→ until this late
+
+- 感心感心湘北高校さすが　→ Impressive, impressive, Shōhoku High School as expected
+- さすが　→ さすが　→ as expected, indeed
+
+p. 239
+- ウチの最初の相手だけある　→ They are worthy as our first opponent
+- だけある　→ だけある　→ worthy of, as expected
+
+p. 240
+- 遠すぎた　→ Too far
+- 遠すぎ　→ とおすぎ　→ too far
