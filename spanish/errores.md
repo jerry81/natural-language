@@ -436,3 +436,6 @@
 109.  Is it hot in January?
 - Hace color en enero? - incorrect
 - Hace calor en enero? - correct
+
+110.  (l) no es piquante - incorrect
+- No es picante - correct

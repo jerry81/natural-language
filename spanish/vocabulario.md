@@ -199,6 +199,8 @@ en oferta - on sale
 
 ## p
 
+Perezoso - lazy
+
 patinar - to skate
 
 una peluquería - hair salon
@@ -322,6 +324,8 @@ la taza - cup
 tallas - sizes
 
 # v
+
+vecina - neighbor
 
 vender - to sell
 
