@@ -2,6 +2,12 @@
 
 - read left to right
 - vowels above and below consonants
+- 5 tones, high, mid, low, rising, falling - indicated by tone marks above consonants
+  - mid tone - or no mark 1
+  - high tone / 2
+  - low tone \ 3
+  - falling tone ^ 4
+  - rising tone v 5
 
 # vowels
 
