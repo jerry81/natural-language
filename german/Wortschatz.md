@@ -1072,6 +1072,8 @@ Die Rückkehr - return trip
 
 # S
 
+süßigkeiten - sweets, candy
+
 schwächer - weaker
 
 die Seite - the page

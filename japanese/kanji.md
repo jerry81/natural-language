@@ -1187,6 +1187,8 @@ islam教　→ きょう
 
 ## し
 
+深呼吸　→ しんこきゅう　→ deep breathing
+
 芝生　→ しばふ　→ lawn, grass
 
 商店街　→ しょうてんがい　→ shopping street

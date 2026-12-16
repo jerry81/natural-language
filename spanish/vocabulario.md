@@ -148,6 +148,8 @@ juntas - together
 
 ## l
 
+llega pronto - come early
+
 lindo - lovely
 
 un lugar - a place
