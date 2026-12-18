@@ -1367,6 +1367,8 @@ untersuchen - checkup
 
 # V
 
+verbringen - to spend (time)
+
 Verstecken - hide-and-seek
 
 verdiene - to earn
