@@ -1072,6 +1072,8 @@ Die Rückkehr - return trip
 
 # S
 
+schlimm - naughty
+
 süßigkeiten - sweets, candy
 
 schwächer - weaker
