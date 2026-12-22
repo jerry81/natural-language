@@ -37,3 +37,39 @@ p. 94
 - ワイは入ったばかりの一年
 
 - 相田彦一やよろしく　→ nice to meet you, I'm Hikokazu Aida
+
+- p. 95
+- しかしさすがでかいな　→ As expected, he's huge
+- さすが　→ as expected
+- でかい　→ でかい　→ huge, big
+
+- そやろ　→ Right?
+
+- よく調べとるやろつっふっ　→ You've done your research well, huh?
+- よく　→ よく　→ well
+- 調べとる　→ しらべとる　→ have researched
+- やろ　→ right?
+
+- ワイのチュックの厳しさは大阪一やいわれとったからな　→ They say my check is the strictest in Osaka
+- チュック　→ check
+- 厳しさ　→ きびしさ　→ strictness
+- 大阪一　→ おおさかいち　→ the best in Osaka
+- やいわれとった　→ was said to be
+
+- 中学は大阪やってん高校からこっちなんや　→ I was in Osaka for middle school, and I've been here since high school
+- やってん　→ was
+- こっち　→ here
+- なんや　→ is (casual)
+
+- 色々調べることが多くて　かなわんわ知らんやつばっかやからな　→ There are so many things to research, I can't handle it, it's all people I don't know
+
+- けどおかしいな流川くんゆうたら男前で　やたら女にモテるゆう話なんやけどな　→ But it's strange, when it comes to Rukawa-kun, he's handsome and apparently popular with girls
+- 男前　→ いけめん　→ handsome
+- やたら　→ excessively, unusually
+- 女にモテる　→ popular with girls
+- ゆう話　→ ゆうはなし　→ the story goes
+
+- こんな　けったいな赤い頭で　ホンマにモテるんかいな　→ With such a strange red head, is he really popular with girls?
+
+- モテへんやろ　ほんまの話　→ He probably isn't popular with girls, to be honest
+
