@@ -1617,3 +1617,7 @@ Kannst du das Hemd anziehen - correct
 
 451.  Sie kommt nächstes Woche - incorrect
 - Sie kommt nächste Woche - correct
+
+452.  Geht ihr nächste Woche wandern?
+- Are you walking next week? - incorrect
+- Are you going hiking next week?  - correct

@@ -109,6 +109,8 @@ die Anzahl - the numer
 
 # B
 
+die Beförderung - promotion, transport
+
 die Bühne - stage
 
 besorgt - worried
@@ -1458,6 +1460,10 @@ vorstellung - performance
 vorstellen - to introduce, to imagine
 
 # W
+
+ein Witz - a joke
+
+wird - will, becomes
 
 Weinen - to weep, cry
 
