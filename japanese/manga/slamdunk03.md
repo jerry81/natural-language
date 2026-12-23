@@ -73,3 +73,37 @@ p. 94
 
 - モテへんやろ　ほんまの話　→ He probably isn't popular with girls, to be honest
 
+p. 96
+- 桜木も　いいとこあるよな　→ Sakuragi also has his good points, right?
+
+p. 97
+- 一人で早朝からレイアップの練習してたなんてなあ　→ Practicing layups alone from early morning, huh?
+- 早朝　→ そうちょう　→ early morning
+
+- 可愛いとこあるじゃんか　→ He has cute points, doesn't he?
+
+- あいつも負けず嫌いだからな　→ He's also a sore loser, you know
+
+- どこが可愛いんだあんなクソガキ　→ What's cute about that brat?
+- クソガキ　→ くそがき　→ brat, damn kid
+
+- スポッツする者にとって負けず嫌いってのは大事だけどな　→ Being a sore loser is important for someone who plays sports, you know
+- だけどな　→ but you know
+
+- それに覚えも早いし　→ Moreover, he learns quickly
+- 覚えも早い　→ おぼえもはやい　→ learns quickly
+
+- 青田じゃないけどすごい逸材だよあいつは　→ He's an amazing talent, even though he's not a prodigy
+- 逸材　→ いつざい　→ talent, exceptional person
+
+- あいつが　いつか湘北港バスケ部をしょって立つような男になったら　→ If he becomes a man who carries the Shohoku basketball team on his shoulders someday
+
+- その時は　きっとすごいチームができてるような気がするんだよな　→ I feel like there will definitely be an amazing team at that time
+
+- 俺はあいつがいつかバスケ部を廃部に追いやるようなきがしてならんわ　→ I can't help but feel that he'll eventually drive the basketball club to disbandment
+- 廃部に追いやる　→ はいぶにおいやる　→ drive to disbandment
+
+- 暴力事件とかで　→ Due to violent incidents or something
+- とかで　→ or something like that
+
+- まさか　→ まさか　→ No way, surely not
