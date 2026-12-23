@@ -1,5 +1,7 @@
 # a
 
+allora - then
+
 anche - also
 
 al - to
@@ -186,6 +188,8 @@ ragno - spider
 - arachno
 
 # s
+
+salve - hello
 
 - sorella - sister
 - similar to sorority

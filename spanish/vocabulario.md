@@ -2,6 +2,8 @@
 
 # a
 
+actriz - actress
+
 allí - there
 
 a pie - on foot
@@ -139,6 +141,8 @@ habitacion - bedroom
 
 ## i
 
+impaciente - impatient
+
 invitada - guest (female)
 
 ## j
@@ -163,6 +167,8 @@ lloviendo - raining
 lejos - far
 
 ## m
+
+maleducado - rude/ill-mannered
 
 morado - purple
 
@@ -200,6 +206,8 @@ oferta - offer/deal
 en oferta - on sale
 
 ## p
+
+peinarse - to comb one's hair
 
 Perezoso - lazy
 

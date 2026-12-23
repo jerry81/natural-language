@@ -215,6 +215,8 @@
 
 # ㅈ
 
+죄송합니다 -> "joesonghamnida" -> I'm sorry (formal)
+
 전화 -> "jeonhwa" -> phone
 
 잘 부탄드려요 - jal butandeulyeoyo - 请多关照
@@ -248,6 +250,8 @@
 - jibjab homepage, also like mandarin
 
 # ㅁ
+
+맛있는 -> "masinneun" -> delicious
 
 미안합니다 -> "mianhabnida" -> i'm sorry
 
@@ -336,6 +340,8 @@
 
 # ㅉ
 
+찌개 -> "jjigae" -> stew
+
 쪽 -> "jjoeg" -> side
 
 찢다 -> jjida -> tear
@@ -344,11 +350,17 @@
 
 # ㄹ
 
+른 -> "reun" -> different
+
 로 -> "loo" -> as
 
 # ㅅ
 
-생일 죽하해요 - 生日快乐
+서른 -> "seoreun" -> thirty
+
+살이에요 -> "sal-ieyo" -> I am ... years old
+
+생일 축하해요 -> "saengil chukhahaeyo" -> happy birthday
 
 사장(님) - boss(honorific)
 
