@@ -323,6 +323,8 @@
 
 ## ひ
 
+酷い　→ ひどい　→ terrible, awful
+
 膝　→ ひざ　→ knee(s)
 
 控えます　→ ひかえます　→ to refrain from
@@ -1186,6 +1188,8 @@ islam教　→ きょう
 背　→ せ　→ physique, body
 
 ## し
+
+白黒　→ しろくろ　→ black and white
 
 深呼吸　→ しんこきゅう　→ deep breathing
 

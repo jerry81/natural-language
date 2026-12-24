@@ -79,6 +79,8 @@ Review
 
 ## カ
 
+カーテン　→ curtain
+
 カバン　→ bag
 
 ## コ
@@ -124,6 +126,10 @@ Review
 ラッシュ　→ rush (rush hour)
 
 # s
+
+## シ
+
+シリアル　→ cereal
 
 ## サ
 
