@@ -107,3 +107,28 @@ p. 97
 - とかで　→ or something like that
 
 - まさか　→ まさか　→ No way, surely not
+
+p.  98
+- 何すんねん　→ What are you doing? (casual)
+
+- どうゆうことや　→ What do you mean? (casual)
+
+- 誰が流川だこらあ　→ Who do you think Rukawa is? (casual)
+
+p.  99
+- 馬鹿タレサル　→ You idiot, Saru
+
+- この俺を流川如きと一緒にするな　→ Don't lump me together with someone like Rukawa
+- 流川如き　→ るかわごとき　→ someone like Rukawa
+- 一緒にするな　→ いっしょにするな　→ don't lump together
+
+- ごときだあんなの　→ Someone like that
+
+- 流川が中学でどれほどの選手だったか　知らんが俺に言わせりゃしょせん中学レベルだな　→ I don't know how good Rukawa was in middle school, but if you ask me, he's just middle school level
+
+- そう　やつも高校に入ってかべに当たってるようだ　→ Yeah, he's also hitting a wall since entering high school
+- かべに当たってる　→ かべにあたってる　→ hitting a wall (struggling)
+
+- 俺というかべにな　→ He's hitting a wall against me, you know
+
+- あんたは一体　→ What on earth are you?
