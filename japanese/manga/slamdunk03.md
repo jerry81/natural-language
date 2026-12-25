@@ -132,3 +132,19 @@ p.  99
 - 俺というかべにな　→ He's hitting a wall against me, you know
 
 - あんたは一体　→ What on earth are you?
+
+p.  100
+- 赤木キャプテンを知っとるかね　→ Do you know Captain Akagi? (casual)
+
+- その名前やったら毎日聞いてるで　→ If it's that name, I hear about him every day (casual)
+
+- 打倒赤ぎゆうてな　→ Saying we must defeat Akagi (casual)
+
+- うちのエースセンターの先輩の口グセや　→ It's the catchphrase of our ace center senior (casual)
+
+- 魚住か　→ Is it Uozumi? (casual)
+
+- アイツは絶対燃えてるぜ　→ He's definitely fired up (casual)
+
+- お前を倒そうとな　→ He's saying he wants to defeat you (casual)
+
