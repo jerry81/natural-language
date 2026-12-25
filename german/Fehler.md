@@ -1621,3 +1621,14 @@ Kannst du das Hemd anziehen - correct
 452.  Geht ihr nächste Woche wandern?
 - Are you walking next week? - incorrect
 - Are you going hiking next week?  - correct
+
+453.  (L) Ich brauche dieses Sache - incorrect
+- Ich brauche diese Sache - correct
+
+454.  When do you train, Max and Anna?
+- Wann tranieren ihr, Max und Anna? - incorrect
+- Wann trainiert ihr, Max und Anna? - correct
+
+455.  You are Ms. Schmitt and Mr. Wolf, correct?
+- Sie sind Frau und Herr Schmitt, richtig?  - incorrect
+- Sie sind Frau Schmitt und Herr Wolf, richtig? - correct
