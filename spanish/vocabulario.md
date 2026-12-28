@@ -2,6 +2,8 @@
 
 # a
 
+apellido - last name/surname
+
 actriz - actress
 
 allí - there
@@ -41,6 +43,8 @@ boleta - ticket
 bastante - quite
 
 ## c
+
+contador - accountant
 
 cita - date
 
@@ -135,6 +139,8 @@ genial - great
 
 ## h
 
+harina - flour
+
 hornear - baking/to bake
 
 habitacion - bedroom
@@ -146,6 +152,8 @@ impaciente - impatient
 invitada - guest (female)
 
 ## j
+
+jamás - never
 
 juntas - together
 - junting (hunting) together
@@ -254,6 +262,8 @@ el postre - the dessert
 
 ## q
 
+quedarse - to stay/remain
+
 querido diario - dear diary
 
 qué pena - what a shame
@@ -269,6 +279,8 @@ quisiera - i would like
 Qué hago - what do i do
 
 ## r
+
+regresa - he/she returns
 
 rubio - blond
 

@@ -439,3 +439,11 @@
 
 110.  (l) no es piquante - incorrect
 - No es picante - correct
+
+111.  Yes I eat meat
+- Si, yo come carne - incorrect
+- Si, yo como carne - correct
+
+112.  He never runs
+- Él jamás nunca - incorrect
+- Él jamás corre - correct

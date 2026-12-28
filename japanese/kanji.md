@@ -998,6 +998,8 @@ islam教　→ きょう
 
 ## お　
 
+落ち着いて　→ おちついて　→ calm down (polite)
+
 怒ります　→ おこります　→ get angry
 
 お絞り　→ おしぼり　→ wet towel (provided at restaurants)

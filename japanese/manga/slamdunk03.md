@@ -148,3 +148,25 @@ p.  100
 
 - お前を倒そうとな　→ He's saying he wants to defeat you (casual)
 
+p.  101
+- なんせあのにmの魚住とっちゃあ　あんなに抑えられたのは生まれて初めてだろうからな　→ After all, for someone like Uozumi, it must be the first time in his life that he was so well contained
+- とっちゃあ　→ とっちゃあ　→ for someone like (casual)
+- 抑えられた　→ おさえられた　→ was contained, was held back
+
+- 去年当たった時　→ When we faced each other last year
+
+- なんでも試合は　１００点チームで陵南のボロ勝ちやったそうや　→ Apparently, the game was a blowout victory for Ryonan with a 100-point team (casual)
+- ボロ　→ ぼろ　→ blowout, lopsided (casual)
+
+- けど魚住さんだけは湘北の赤木さんに完全に抑えられて　→ But only Uozumi was completely contained by Akagi from Shohoku
+
+- カントクに相当怒られたらしいで　→ Apparently, he got scolded quite a bit by the coach (casual)
+
+- その日から魚住さんは鬼のように燃えとるゆう話や　→ Apparently, since that day, Uozumi has been fired up like a demon (casual)
+
+- 確かにすごいで　→ Indeed, that's amazing (casual)
+
+- わいの今まで見た中で最高のセンターや　→ He's the best center I've ever seen (casual)
+
+- ワイの尊敬する先輩の一人なんや　→ He's one of the seniors I respect (casual)
+- 尊敬する　→ そんけいする　→ to respect
