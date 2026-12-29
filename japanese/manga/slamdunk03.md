@@ -170,3 +170,12 @@ p.  101
 
 - ワイの尊敬する先輩の一人なんや　→ He's one of the seniors I respect (casual)
 - 尊敬する　→ そんけいする　→ to respect
+
+p. 102
+- その魚住さんを抑えたゆう湘北の赤木さん　→ Akagi from Shohoku, who supposedly contained Uozumi
+
+- こらあ赤丸要チェックや思て　→ I thought this is a must-check for Akamura (casual)
+
+- まさか　→ No way, it can't be (casual)
+
+- あなたが赤井さん　→ You are Akai-san (casual)
