@@ -179,3 +179,5 @@ p. 102
 - まさか　→ No way, it can't be (casual)
 
 - あなたが赤井さん　→ You are Akai-san (casual)
+
+-

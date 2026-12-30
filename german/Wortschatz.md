@@ -1074,6 +1074,8 @@ Die Rückkehr - return trip
 
 # S
 
+stimmst du mir zu - do you agree with me
+
 schlimm - naughty
 
 süßigkeiten - sweets, candy

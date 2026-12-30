@@ -1632,3 +1632,7 @@ Kannst du das Hemd anziehen - correct
 455.  You are Ms. Schmitt and Mr. Wolf, correct?
 - Sie sind Frau und Herr Schmitt, richtig?  - incorrect
 - Sie sind Frau Schmitt und Herr Wolf, richtig? - correct
+
+456.  I find her hat beautiful
+- ich finde seine hut schön - incorrect
+- Ich finde ihren Hut schön - correct
