@@ -180,4 +180,29 @@ p. 102
 
 - あなたが赤井さん　→ You are Akai-san (casual)
 
--
+p.  103
+- 俺があんなゴリ面してるか　→ Am I making such a gorilla face? (casual)
+- ばかタレが　→ You idiot (casual)
+
+- ワイは顔は知らんのや　→ I don't know his face (casual)
+
+- どつかんといてぐあっ　→ Don't hit me, geez (casual)
+- どつかん　→ どつかん　→ don't hit (casual)
+
+- 何をかくそう　→ To tell the truth, actually (casual)
+- 俺はその赤木キャプテンのの後継者と目される男といわれている　→ I am said to be the man regarded as the successor of Captain Akagi (casual)
+- 後継者　→ こうけいしゃ　→ successor
+
+- またの名を次期キャプテン当確男　→ Also known as the man certain to be the next captain (casual)
+- 当確男　→ とうかくおとこ　→ man certain to be next captain (casual)
+
+- ほんまでっか　→ Really? (casual)
+
+- 自分でいうのもなんだけどな　→ I know it's weird to say it myself, but (casual)
+
+- この体格にあのジャンプ力　→ With this physique and that jumping ability (casual)
+
+- ただ者やないとは思うたけどな　→ I thought he was no ordinary person, though (casual)
+
+- チェック不足やったわ　→ I was lacking in checking (casual)
+- 不足　→ ふそく　→ lack, shortage
