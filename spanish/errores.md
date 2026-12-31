@@ -447,3 +447,15 @@
 112.  He never runs
 - Él jamás nunca - incorrect
 - Él jamás corre - correct
+
+113.  They never comb their hair!
+- Ellos nunca se pienen el pelo - incorrect
+- Ellas nunca se peinan! - correct
+
+114.  They don't wear expensive clothes
+- Ellos no se llevan rompes caros - incorrect
+- No usan ropa car - correct
+
+115.  I don't speak with rude people
+- No hablo con gentes groseros - incorrect
+- No hablo con personas maleducadas - correct

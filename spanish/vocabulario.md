@@ -347,6 +347,8 @@ tallas - sizes
 
 # v
 
+ver - to see
+
 vecina - neighbor
 
 vender - to sell
