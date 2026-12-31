@@ -206,3 +206,23 @@ p.  103
 
 - チェック不足やったわ　→ I was lacking in checking (casual)
 - 不足　→ ふそく　→ lack, shortage
+
+p.  104
+- そういわれれば　ええ面構えをしとる　→ Now that you mention it, he has a good-looking face (casual)
+- 面構え　→ つらがまえ　→ facial expression, look (casual)
+
+- そうか　次期キャプテン　→ I see, the next captain (casual)
+
+- なんか色々失礼なこと言うて　→ I said various rude things (casual)
+- 何も知らん一年坊主なもんで　→ Because I'm a clueless first-year student (casual)
+- 坊主　→ ぼうず　→ first-year student (casual)
+
+- まあまあ　気にするない　→ Don't worry about it (casual)
+
+- 気さくな人やな　→ He's a friendly person (casual)
+
+- 出来だ人や　→ He's a capable person (casual)
+
+-　ちなみに俺は赤木キャプテンに勝ったことがある　→ By the way, I have beaten Captain Akagi (casual)
+
+-　赤木さんに勝った　→ I beat Akagi-san (casual)
