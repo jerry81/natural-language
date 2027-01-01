@@ -226,3 +226,23 @@ p.  104
 -　ちなみに俺は赤木キャプテンに勝ったことがある　→ By the way, I have beaten Captain Akagi (casual)
 
 -　赤木さんに勝った　→ I beat Akagi-san (casual)
+
+p.  105
+- 失礼しました　→ Excuse me (casual)
+
+- まあまあ気にするない　→ Don't worry about it (casual)
+
+- ワイが県内最強のセンター思うとった魚住さん　→ Uozumi, whom I thought was the strongest center in the prefecture (casual)
+- 最強　→ さいきょう　→ strongest (casual)
+
+- その魚住さんを抑えた赤木さんに　→ To Akagi-san, who contained Uozumi (casual)
+
+- なんでバッシュはいてへんのですか　→ Why aren't you wearing basketball shoes? (casual)
+
+- 何それ　→ What's that? (casual)
+
+- 何って　→ What do you mean? (casual)
+
+- せやからバッシュですよバスケットシューズ　→ I mean basketball shoes (casual)
+
+- なんで体育館シューズで　→ Why are you wearing gym shoes? (casual)
