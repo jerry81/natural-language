@@ -246,3 +246,11 @@ p.  105
 - せやからバッシュですよバスケットシューズ　→ I mean basketball shoes (casual)
 
 - なんで体育館シューズで　→ Why are you wearing gym shoes? (casual)
+
+p.  106
+- しもた　→ I messed up (casual)
+
+- へえいくら　すんだそれ　→ Wow, how much did that cost? (casual)
+
+- つまらんことを聞きました　→ I asked a trivial question (casual)
+
